@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Collège Révisions",
+    "slug": "college-revisions",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.college.revisions",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "package": "com.college.revisions"
+    },
+    "web": {}
+  }
+}
